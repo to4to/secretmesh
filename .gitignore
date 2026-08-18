@@ -1,0 +1,21 @@
+# Air temporary build directory
+tmp/
+
+# Go build output
+bin/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Coverage
+coverage.out
